@@ -12,7 +12,7 @@ The following are the datasets that are used as a part of this lab assignment
 
 1. Train
 2. Heart Disease UCI
-3.
+3. Given input file
 4. Forest Fires
 
 ### QUESTION1:
@@ -94,7 +94,17 @@ f. Find all the sentences with the most repeated tri-grams
 g. Extract those sentences and concatenateh. Print the concatenated result.
 
 
+![](https://github.com/saidivyachennupati/python_lab/blob/master/lab%202/3/documentation/3-1.PNG?raw=true)
 
+![](https://github.com/saidivyachennupati/python_lab/blob/master/lab%202/3/documentation/3-2.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/lab%202/3/documentation/3-3.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/lab%202/3/documentation/3-4.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/lab%202/3/documentation/3-5.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/lab%202/3/documentation/3-6.PNG?raw=true)
 
 
 
