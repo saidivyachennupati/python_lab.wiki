@@ -27,7 +27,13 @@
 
 ![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%202-1.JPG?raw=true)
 
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%202-2.JPG?raw=true)
+
 ## Output Snippets:
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/2-1.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/2.PNG?raw=true)
 
 ### QUESTION 3:
 
@@ -39,16 +45,43 @@
 
 ## Code Snippets:
 
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%204-1.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%204-2.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%204-3.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%204-4.JPG?raw=true)
+
 ## Output Snippets:
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Output4-1.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Output4-2.JPG?raw=true)
 
 ### QUESTION 5:
 
 ## Code Snippets:
 
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%205-1.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%205-2.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%205-3.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%205-4.JPG?raw=true)
+
 ## Output Snippets:
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Output5-1.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Output5-2.JPG?raw=true)
 
 ### QUESTION 6:
 
-## Code Snippets:
+## Code & Output Snippet:
 
-## Output Snippets:
+![](https://github.com/saidivyachennupati/python_lab/blob/master/deeplearninglab3/documentation/Code%206.JPG?raw=true)
+
+
+
