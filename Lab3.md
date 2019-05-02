@@ -12,7 +12,7 @@
 
 4. Niteesha Kothinti, Class Id-20
 
-## AIM : Our objective is to .
+## AIM : To get familiar with Keras Library by doing the given tasks with the given datasets. 
 
 ### QUESTION 1: To implement Linear Regression using keras by building sequential model using given dataset.
 
